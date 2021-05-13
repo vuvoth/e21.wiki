@@ -1,2 +1,2 @@
 # I. Hash function 
-## 1.Background 
+## 1. Background 
